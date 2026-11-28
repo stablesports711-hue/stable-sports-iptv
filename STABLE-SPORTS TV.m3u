@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=93eeb44d1f28ed952f0122a4c9e213af:ad2fd224bbd23bb898ec346ebf1bd59f
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/72h1hddob2/out/v1/2f42cd5273e24fe2951db3b1d0dc6679/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/72h1hddob2/out/v1/2f42cd5273e24fe2951db3b1d0dc6679/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20265" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956776771020x576.jpg" group-title="Football", Al-Hazem vs Al-Nassr - MATCHDAY 13 - Saudi Pro League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20251" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956804561020x576.jpg" group-title="Football", Betis vs Rayo Vallecano - MATCHDAY 14 - LaLiga 2026/27
