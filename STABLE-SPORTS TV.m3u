@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20266" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956779141020x576.jpg" group-title="Football", Al-Ettifaq vs Al-Hilal - MATCHDAY 13 - Saudi Pro League 2026/27
 https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8
 #EXTINF:-1 tvg-id="tapmad-20252" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956805301020x576.jpg" group-title="Football", Malaga vs Athletic - MATCHDAY 14 - LaLiga 2026/27
