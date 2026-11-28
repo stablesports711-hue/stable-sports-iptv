@@ -4,11 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7da4cf4e5d70d08dc105a46fe42944f1:70b38fae5d9baf9b4cedfd568bb442a6
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20252" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956805301020x576.jpg" group-title="Football", Malaga vs Athletic - MATCHDAY 14 - LaLiga 2026/27
 https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19978" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17955984841020x576.jpg" group-title="Football", Angers vs Lens - MATCHDAY 12 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20267" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956780201020x576.jpg" group-title="Football", Al-Ahli vs Al-Taawoun - MATCHDAY 13 - Saudi Pro League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20253" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956806011020x576.jpg" group-title="Football", Elche vs Atletico Madrid - MATCHDAY 14 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
