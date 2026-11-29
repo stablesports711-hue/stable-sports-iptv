@@ -1,12 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HT755ZQ1" tvg-name="ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
-#EXTINF:-1 tvg-id="tapmad-20257" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956824291020x576.jpg" group-title="Football", Celta vs Villarreal - MATCHDAY 14 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
 #EXTINF:-1 tvg-id="tapmad-19985" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956028401020x576.jpg" group-title="Football", OL vs Monaco - MATCHDAY 12 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20258" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956825491020x576.jpg" group-title="Football", Real Sociedad vs Sevilla - MATCHDAY 14 - LaLiga 2026/27 - Server 1
