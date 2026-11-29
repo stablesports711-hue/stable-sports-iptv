@@ -4,13 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd
 #EXTINF:-1 tvg-id="B0HT755ZQ1" tvg-name="ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20255" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956822691020x576.jpg" group-title="Football", Valencia vs Osasuna - MATCHDAY 14 - LaLiga 2026/27 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20255" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17956822691020x576.jpg" group-title="Football", Valencia vs Osasuna - MATCHDAY 14 - LaLiga 2026/27 - Server 2
