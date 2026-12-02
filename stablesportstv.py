@@ -304,11 +304,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #KODIPROP:inputstream.adaptive.license_key=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" group-title="SPORTS",204.A Sports HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Qtx93tK9/20261202-143247.png" group-title="SPORTS",204.A Sports HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-ASports.m3u8
 #http://fastshare1.com:8080//live/25711345/late8airline/43447.ts
 
-#EXTINF:-1 tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/PTV-Sports.png" group-title="SPORTS",205.PTV Sports
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQPXBmS2/20261202-143605.png" group-title="SPORTS",205.PTV Sports
 #http://premiumtvs.space/live/YqXTywueEV/damp2purchase/89.ts
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-PTVSports.m3u8
 
