@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-19219" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962018051020x576.jpg" group-title="Cricket", Perth Scorchers Women vs Brisbane Heat Women - Challenger - Women's Big Bash League 2026
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20572" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960247551020x576.jpg" group-title="Football", Adelaide United FC (AUS) vs BG Pathum United (THA) - MATCHDAY 6 - AFC Champions League Two 2026/27
@@ -14,6 +14,10 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154
 #EXTINF:-1 tvg-id="tapmad-20562" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960230171020x576.jpg" group-title="Football", Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20557" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960226621020x576.jpg" group-title="Football", FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20582" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960257951020x576.jpg" group-title="Football", Phnom Penh Crown FC (CAM) vs Gangwon FC (KOR) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20577" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960252141020x576.jpg" group-title="Football", Kitchee SC (HKG) vs Kuching City FC (MAS) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
