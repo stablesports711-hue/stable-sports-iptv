@@ -1,10 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HS7SCH6T" tvg-name="Womens Big Bash League 2026 - Challenger - Perth Scorchers Women vs Brisbane Heat Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b106dfa4-57dd-4cc0-84ce-089bcc76bf93/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Womens Big Bash League 2026 - Challenger - Perth Scorchers Women vs Brisbane Heat Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
+
 #EXTINF:-1 tvg-id="tapmad-20582" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960257951020x576.jpg" group-title="Football", Phnom Penh Crown FC (CAM) vs Gangwon FC (KOR) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20577" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960252141020x576.jpg" group-title="Football", Kitchee SC (HKG) vs Kuching City FC (MAS) - MATCHDAY 6 - AFC Champions League Two 2026/27
