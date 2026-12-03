@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=465923850088267c809cd7eed6f7e3f2:f6d81cac26c3f60b8da2f8cec8ed41fa
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/okogqfi87n/out/v1/325db00e13614e8796b6309387e6bd5b/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-19219" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962018051020x576.jpg" group-title="Cricket", Perth Scorchers Women vs Brisbane Heat Women - Challenger - Women's Big Bash League 2026
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20572" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960247551020x576.jpg" group-title="Football", Adelaide United FC (AUS) vs BG Pathum United (THA) - MATCHDAY 6 - AFC Champions League Two 2026/27
