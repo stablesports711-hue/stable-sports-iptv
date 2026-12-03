@@ -223,11 +223,12 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="duronto.bd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwWX3mqbOFKb2kH1j8t-aLWjRJCTvuKH2Ie8NpbOFG3g&s=10.png" group-title="KIDS",160.Duronto Tv
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/BANGLA/Durontotv.m3u8
+http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
 
 #EXTINF:-1 tvg-id="Stable-Sports" tvg-logo="https://yt3.googleusercontent.com/M32uDDSlMkH2-XRmZMvcM64uMzotjxbpzngMS-pnmoDoD-ei--PAHiA0EC9tyiW-5lcXfa6Aqg=s900-c-k-c0x00ffffff-no-rj" group-title="KIDS",161.Nick Bangla
 #EXTVLCOPT:http-user-agent=oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1
-http://tv.cloudcdn.me:80/live.ts?channelId=90242&deviceMac=00:1A:79:F2:0F:96
+http://live.balajibroadband.com:3500/render.m3u8?auth=YhAUSRG4M54s4fDx0iBxWOv2WbZnDZITTjCTUvmsbL8Ykh5k0PrsvYbPqJXpdfGR5FVr3mdTskypLBhC9B6-XQBOiwZ0_5413tDMtLUMcjtvGP-siMJ0voODx0e8DbOX_JhxsXiBBRcxoEFngXv3rSsMeLnovsAlNSpVmPsgq6qkUC8B9YcCuJTtur2gis_WCqdHVtRBmkhO2zXw5KOBfv8J9kLuDJZ1r9_PkDh63Aa6fGzrdrgUJQePshnzAkT1AtH61A8Jg5IieZKg16ER3GGWU7a0YCie9dmSvRgvoDIBK0v4JJIRWnQm4qPSqHYJqSxW-O4eKBjsM4q1iSttlNDBSowvlA==&channel_key_id=1341
+#http://tv.cloudcdn.me:80/live.ts?channelId=90242&deviceMac=00:1A:79:F2:0F:96
 logohttps://jiotvimages.cdn.jio.com/dare_images/images/Nick_Bangla.png
 
 #EXTINF:-1 tvg-id="1345" tvg-name="Sonic Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sonic_Bangla.png" tvg-language="Bengali" tvg-type="Kids" group-title="KIDS",162.Sonic Bangla
