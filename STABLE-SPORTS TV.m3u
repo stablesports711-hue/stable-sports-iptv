@@ -4,13 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSBB9KPX" tvg-name="International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bcfd7104-29f9-4d09-9229-034c1248fd93/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Mma", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Mma", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 2
