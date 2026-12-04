@@ -4,11 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
-#EXTINF:-1 tvg-id="tapmad-20967" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963877811020x576.jpg" group-title="Football", Wimborne Town vs Bradford City - 2nd Round - FA Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20652" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961100921020x576.jpg" group-title="Football", Toulouse vs PSG - MATCHDAY 13 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20749" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963669441020x576.jpg" group-title="Football", Alaves vs Espanyol - MATCHDAY 15 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
