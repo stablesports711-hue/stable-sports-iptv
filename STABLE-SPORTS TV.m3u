@@ -1,10 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HRL7ZT9P" tvg-name="International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2376076b-277d-4ef9-8ac3-afd1a4634513/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd
+
 #EXTINF:-1 tvg-id="tapmad-20653" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg" group-title="Football", LOSC vs Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20653" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961099661020x576.jpg" group-title="Football", LOSC vs Auxerre - MATCHDAY 13 - French Ligue 1 2026/27 - Server 2
