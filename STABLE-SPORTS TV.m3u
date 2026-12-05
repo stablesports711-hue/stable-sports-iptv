@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Cricket", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Cricket", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 2
