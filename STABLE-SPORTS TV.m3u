@@ -4,11 +4,21 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ecae1f7bba739b93c481f5fd984d9fb6:15e45cfe8446d2f559e7213065dc6fc9
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/acho3s7jlg/out/v1/29ee30b7af424bd4b2fca0d3b5382bc3/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Cricket", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Cricket", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 2
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+#EXTINF:-1 tvg-id="tapmad-20381" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963686321020x576.jpg" group-title="Football", Fortis FC Ltd. vs Dhaka Wanderers Club - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20380" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685641020x576.jpg" group-title="Football", Rahamatgonj MFS vs City Club - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20379" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963685011020x576.jpg" group-title="Football", PWD Sports Club vs Fakirerpool Young Mens Club - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20378" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963684351020x576.jpg" group-title="Football", Abahani Ltd. Dhaka vs Bashundhara Kings - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20377" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963683391020x576.jpg" group-title="Football", Brothers Union Ltd vs Arambagh Krira Shangha - Round 7 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
