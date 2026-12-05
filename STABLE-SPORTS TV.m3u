@@ -1,9 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="tapmad-20968" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17964900781020x576.jpg" group-title="Football", Dover Athletic vs Leicester City - 2nd Round - FA Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20741" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671971020x576.jpg" group-title="Football", Villarreal vs Real Sociedad - MATCHDAY 15 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20686" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963735881020x576.jpg" group-title="Mma", Adesanya vs Kopylov - Fight Night - UFC 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20686" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963735881020x576.jpg" group-title="Mma", Adesanya vs Kopylov - Fight Night - UFC 2026 - Server 2
@@ -18,6 +14,10 @@ https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15f
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20654" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961102091020x576.jpg" group-title="Football", Lens vs Le Havre - MATCHDAY 13 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20969" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963879821020x576.jpg" group-title="Football", Barrow AFC vs Kidderminster Harriers - 2nd Round - FA Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20748" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963672751020x576.jpg" group-title="Football", Barcelona vs Celta - MATCHDAY 15 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
