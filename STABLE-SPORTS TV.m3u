@@ -1,14 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HR8X6M6Q" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.72706e13-cdb2-46e4-b825-1c436c7469f3/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",South Africa vs. Bangladesh
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=24ca0b18d354cd881fe9fd389cfb9c6d:efc83a48e4a765d581f8be3d5366e71d
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/w4qodukrxb/out/v1/80dd2534126b4cbe9171cf9317ac3181/cenc.mpd
-#EXTINF:-1 tvg-id="tapmad-20499" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962013111020x576.jpg" group-title="Football", Al Hilal SFC (KSA) vs Al Ain FC (UAE) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20494" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962009911020x576.jpg" group-title="Football", Al Sadd SC (QAT) vs Air Force SC (IRQ) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
+
 #EXTINF:-1 tvg-id="tapmad-20974" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963904871020x576.jpg" group-title="Football", Guiseley vs Notts County - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20745" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963678401020x576.jpg" group-title="Football", Sevilla vs Malaga - MATCHDAY 15 - LaLiga 2026/27
