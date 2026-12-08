@@ -1,6 +1,11 @@
 #EXTM3U
 
-
+#EXTINF:-1 tvg-id="tapmad-20384" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967117861020x576.jpg" group-title="Football", Chattogram City FC Fortis FC Ltd. - MATCHDAY 7 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20383" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967116231020x576.jpg" group-title="Football", Brothers Union Ltd Abahani Ltd. Dhaka - MATCHDAY 7 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20382" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17967115221020x576.jpg" group-title="Football", Fakirerpool Young Mens Club Rahamatgonj MFS - MATCHDAY 7 - Federation Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
