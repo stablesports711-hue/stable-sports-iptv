@@ -4,8 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
-
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+#EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="Football", Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20587" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg" group-title="Football", Al Hussein (JOR) vs Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20504" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg" group-title="Football", Al Gharafa SC (QAT) vs Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
