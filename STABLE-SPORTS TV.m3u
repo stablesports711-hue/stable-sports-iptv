@@ -1,9 +1,25 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="tapmad-21085" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966347781020x576.jpg" group-title="Football", Liverpool vs Porto - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21080" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966339671020x576.jpg" group-title="Football", Arsenal vs Real Madrid - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21079" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966337991020x576.jpg" group-title="Football", Slovan Bratislava vs Shakhtar Donetsk - MATCHDAY 6 - UEFA Champions League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21078" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966336651020x576.jpg" group-title="Football", Real Betis vs Como - MATCHDAY 6 - UEFA Champions League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21141" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968215211020x576.jpg" group-title="Football", Rayo Vallecano vs Athletic - MATCHDAY 8 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21086" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966350291020x576.jpg" group-title="Football", Borussia Dortmund vs Inter - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21084" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966345861020x576.jpg" group-title="Football", Lens vs Bodo/Glimt - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21083" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966343851020x576.jpg" group-title="Football", PSV Eindhoven vs Atletico Madrid - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21082" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966342411020x576.jpg" group-title="Football", Stuttgart vs LOSC Lille - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-21081" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966340931020x576.jpg" group-title="Football", LASK vs Fenerbahce - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
