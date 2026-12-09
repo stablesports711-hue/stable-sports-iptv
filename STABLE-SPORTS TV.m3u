@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20622" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963837191020x576.jpg" group-title="Football", Al Rayyan SC (QAT) vs Al Taawoun FC (KSA) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20617" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963812701020x576.jpg" group-title="Football", Al Nahda Club (OMA) vs Al Faisaly (JOR) - MATCHDAY 6 - AFC Champions League Two 2026/27
