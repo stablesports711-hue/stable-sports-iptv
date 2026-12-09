@@ -1,10 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HRS7BRWY" tvg-name="International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5e12835a-b193-4fd7-9e14-4e32512cc14b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
+
 #EXTINF:-1 tvg-id="tapmad-21079" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966337991020x576.jpg" group-title="Football", Slovan Bratislava vs Shakhtar Donetsk - MATCHDAY 6 - UEFA Champions League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21078" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966336651020x576.jpg" group-title="Football", Real Betis vs Como - MATCHDAY 6 - UEFA Champions League 2026/27
