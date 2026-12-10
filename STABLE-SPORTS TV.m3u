@@ -4,13 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2364d475692d81900751f625bc5341b1:95552c18957e5ceaae4189f2517118fd
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1/e879cae27d71418da8f46857e6220011/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1/e879cae27d71418da8f46857e6220011/cenc.mpd
 #EXTINF:-1 tvg-id="B0HR68182Z" tvg-name="Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc0f1bf1-e8c2-4b33-825f-db83354fecf3/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Bangladesh tour of South Africa 2026 - 1st T20I - South Africa vs Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-21005" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968412411020x576.jpg" group-title="Football", AZ Alkmaar vs Sturm Graz - MATCHDAY 5 - UEFA Europa League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21004" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968407871020x576.jpg" group-title="Football", Omonoia vs Celtic - MATCHDAY 5 - UEFA Europa League 2026/27
