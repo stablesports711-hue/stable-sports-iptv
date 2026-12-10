@@ -1,23 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="tapmad-21014" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968448961020x576.jpg" group-title="Football", Milan vs Sunderland - MATCHDAY 5 - UEFA Europa League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21013" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968446721020x576.jpg" group-title="Football", Bournemouth vs Viktoria Plzen - MATCHDAY 5 - UEFA Europa League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21012" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968443111020x576.jpg" group-title="Football", Lech Poznan vs Ferencvaros - MATCHDAY 5 - UEFA Europa League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21011" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968436451020x576.jpg" group-title="Football", Levski Sofia vs Lillestrom - MATCHDAY 5 - UEFA Europa League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21010" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968431601020x576.jpg" group-title="Football", Benfica vs OFI - MATCHDAY 5 - UEFA Europa League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21009" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968428251020x576.jpg" group-title="Football", Leverkusen vs Besiktas - MATCHDAY 5 - UEFA Europa League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21008" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968423721020x576.jpg" group-title="Football", RB Salzburg vs Sparta Praha - MATCHDAY 5 - UEFA Europa League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21007" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968419311020x576.jpg" group-title="Football", OL vs Union - MATCHDAY 5 - UEFA Europa League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21006" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968415801020x576.jpg" group-title="Football", Real Sociedad vs Torreense - MATCHDAY 5 - UEFA Europa League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mfqumnIR7dHSMQ27pOm2TWxqhTucesiOuBMbkZK4a_jA7YoYLowauOIvqi0tgn4Xlh9UpW5Bew=s900-c-k-c0x00ffffff-no-rj" group-title="LIVE SPORTS",INTERNATIONAL LEAGUE T20
