@@ -1,7 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="tapmad-21096" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966427601020x576.jpg" group-title="Mma", Boris Esperanca vs Samuel - PFL Africa - PFL 2026
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20666" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968186541020x576.jpg" group-title="Football", Angers vs Strasbourg - MATCHDAY 14 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20665" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968097551020x576.jpg" group-title="Football", Nice vs Lens - MATCHDAY 14 - French Ligue 1 2026/27
