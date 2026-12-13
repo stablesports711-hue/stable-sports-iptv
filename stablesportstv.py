@@ -290,11 +290,13 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-
 
 
 #EXTINF:-1 tvg-id="tsportshd" tvg-name="T Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJeIJ7nGU2y9uCXWzA0ndZSf0wnDcW2buD1nOOOj1_r4C4KxSs85c9xCh&s=10" group-title="SPORTS",201.T Sports
-http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-TSports.m3u8
+http://dvltv.cc:80/play/pVP3tbb9mKmF9bh8qD6s2E4u8189Oa8hp8J8VsOGPeE/m3u8
+#http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
+#https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-TSports.m3u8
 
 #EXTINF:-1 tvg-id="tsportshd" tvg-name="T Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJeIJ7nGU2y9uCXWzA0ndZSf0wnDcW2buD1nOOOj1_r4C4KxSs85c9xCh&s=10" group-title="SPORTS",202.T Sports HD
-http://103.209.196.22:84/feed1001/index.m3u8
+http://dvltv.cc:80/play/pVP3tbb9mKmF9bh8qD6s2BVgvD--iKP5P_ehL_J5Xg0/m3u8
+#http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1 tvg-id="tsportshd" tvg-name="T Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJeIJ7nGU2y9uCXWzA0ndZSf0wnDcW2buD1nOOOj1_r4C4KxSs85c9xCh&s=10" group-title="SPORTS",203.T Sports FHD
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
