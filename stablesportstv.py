@@ -508,6 +508,7 @@ http://live.balajibroadband.com:3500/live/587.m3u8
 http://live.balajibroadband.com:3500/live/250.m3u8
 #http://103.180.212.191:3500/live/250.m3u8
 
+ALL-LOGO:::https://github.com/AsimDipto/Logo-box/
 
 XTINF:-1 group-title="MOVIE 2026" tvg-logo="https://i.ibb.co.com/9m9SqPMy/images-2.jpg",Prince [2026]
 ttps://yellow-flower-41fc.cinepixserver00.workers.dev/1:/22-5-26/ottboxbd.COM%20-%20Prince%20Once%20Upon%20a%20Time%20in%20Dhaka%202026%20Bengali%20ORG%201080p%20WEB-DL%20x264.mkv
