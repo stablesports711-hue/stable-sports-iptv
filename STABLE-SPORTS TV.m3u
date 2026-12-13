@@ -4,13 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
-#EXTINF:-1 tvg-id="B0HRX85VB1" tvg-name="International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.469d337b-fe5d-4a97-a5e4-4d6e883b386e/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 28th Match - Dubai Capitals vs Mi Emirates
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS7XS3TM" tvg-name="International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0fe3e571-5419-4eae-9f13-72b513f75827/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 29th Match - Desert Vipers vs Gulf Giants
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=60b45f97d097c4e57650b63dccaf67c1:5ec7f20ddaca538938bfd441ba4dfa3d
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/b59gky6acv/out/v1/3000d27128ca4596a2c51423416b217b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=5168c9519a44428dbd51aca50428b313:909bdfb01cc8fcfb8074928d8698417a
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/olrjmwugkv/out/v1/01e090395ad6439883104fb6a20b7004/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20715" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968851281020x576.jpg" group-title="Cricket", India vs Sri Lanka - 1st ODI - Sri Lanka Tour of India 2026
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20755" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969856301020x576.jpg" group-title="Football", Atletico Madrid vs Valencia - MATCHDAY 16 - LaLiga 2026/27
