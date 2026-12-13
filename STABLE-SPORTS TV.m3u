@@ -4,7 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c4c61b737c8be0da7b55a614ffb3ebc:beacccaf58a9f2c0c988c954edd35943
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnzyzyjwng/out/v1/55f86c2467214d08aa278291395a8c62/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnzyzyjwng/out/v1/55f86c2467214d08aa278291395a8c62/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQCWCGQW" tvg-name="ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="Cricket", Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20688" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962972191020x576.jpg" group-title="Mma", Oliveira vs Lopes - UFC 335 - UFC 2026
