@@ -4,8 +4,15 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd
-
+https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd
+#EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a4f9e2beead42048d161b0866da9a760:3b825e261502127f578e651dace95e20
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
+#EXTINF:-1 tvg-id="tapmad-20816" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962849941020x576.jpg" group-title="Cricket", Brisbane Heat vs Sydney Sixers - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (I Screen - AQ)
 https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stablesportstv/asraful
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (PRIME VIDEO - AQ)
