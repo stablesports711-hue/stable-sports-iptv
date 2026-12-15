@@ -1,18 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HRTWH2G7" tvg-name="Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4f9e2beead42048d161b0866da9a760:3b825e261502127f578e651dace95e20
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSJWPMYH" tvg-name="ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2258081f-2959-4d09-98c5-db718da1d29c/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",ACC Women's U19 Asia Cup 2026 - 10th Match - Pakistan Women U19 vs Indonesia Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3edf97b4c444e842505d8fec7446a792:d90f59243714e75a7f3edfc1145a5961
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/b6uvnyl7gy/out/v1/d417e4d6f9304906ba469d522ffb8dc9/cenc.mpd
-#EXTINF:-1 tvg-id="tapmad-20816" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962849941020x576.jpg" group-title="Cricket", Brisbane Heat vs Sydney Sixers - Group Stage - Big Bash League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
 #EXTINF:-1 tvg-id="tapmad-20392" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972321091020x576.jpg" group-title="Football", Mohammedan SC Ltd vs City Club - MATCHDAY 8 - Federation Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (I Screen - AQ)
