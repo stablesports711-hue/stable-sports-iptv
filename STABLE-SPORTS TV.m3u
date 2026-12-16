@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
 #EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -16,19 +16,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS8S7MKJ" tvg-name="Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9adf0435-4f9f-4799-bc92-03ce78e8fb18/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8284e47ee99a77ad231a54eca2ab7f76:96ee0304443450097c6f2dc9f2d8a356
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSFV6BPP" tvg-name="ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b59a83-75cf-409f-a0ee-caeaa13d8791/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20716" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968866901020x576.jpg" group-title="Cricket", India vs Sri Lanka - 2nd ODI - Sri Lanka Tour of India 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20716" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968866901020x576.jpg" group-title="Cricket", India vs Sri Lanka - 2nd ODI - Sri Lanka Tour of India 2026 - Server 2
