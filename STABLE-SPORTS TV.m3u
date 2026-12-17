@@ -4,9 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
-#EXTINF:-1 tvg-id="tapmad-20681" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972312731020x576.jpg" group-title="Football", Al-Riyadh vs Al-Ittihad - MATCHDAY 16 - Saudi Pro League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20682" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972313601020x576.jpg" group-title="Football", Al-Hilal vs Abha - MATCHDAY 16 - Saudi Pro League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (I Screen - AQ)
