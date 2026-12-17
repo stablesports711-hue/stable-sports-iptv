@@ -20,7 +20,7 @@ SOURCES_BEFORE_CUSTOM = [
 
     "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u",
     
-    "https://tamil-m3u-b58859.gitlab.io",
+    "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7c",
 ]
 
 
