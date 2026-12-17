@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960288141020x576.jpg" group-title="Cricket", Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20890" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974097711020x576.jpg" group-title="Cricket", MSL - Match Day 5 - Group Stage - Melbourne Super League Premiers 2026
