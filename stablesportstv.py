@@ -100,11 +100,11 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH0LsRdDHYdFgUA6Uus-wPC6V5G59KENdmzhDy3mhX_TGU0YAEX1NBTzs_&s=10.png" group-title="BANGLA",114.BTV CTG
-https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/tracks-v1a1/mono.ts.m3u8
 #http://fastshare1.com:8080//live/25711345/late8airline/3818.ts
 
 #EXTINF:-1 group-title="News" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png",115.Somoy TV
-https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/mono.ts.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/somoy_tv_720/index.m3u8
 #http://172.17.50.112:84/ant1008/video.m3u8
 
 
