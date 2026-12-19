@@ -10,13 +10,13 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/essd
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20717" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg" group-title="Cricket", India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20717" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968868531020x576.jpg" group-title="Cricket", India vs Sri Lanka - 3rd ODI - Sri Lanka Tour of India 2026 - Server 2
