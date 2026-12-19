@@ -1,16 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",India vs. Sri Lanka
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
-#EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
+
 #EXTINF:-1 tvg-id="tapmad-21163" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972896341020x576.jpg" group-title="Mma", Lapilus vs Mckee - Final - PFL 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20768" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974123501020x576.jpg" group-title="Football", Osasuna vs Villarreal - MATCHDAY 17 - LaLiga 2026/27
