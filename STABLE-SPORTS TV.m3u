@@ -4,13 +4,13 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
 #EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 #EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
