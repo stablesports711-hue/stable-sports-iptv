@@ -4,19 +4,19 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
 #EXTINF:-1 tvg-id="B0HWZRF5LT" tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960349431020x576.jpg" group-title="Cricket", South Africa vs England - 1st Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20763" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974139101020x576.jpg" group-title="Football", Rayo Vallecano vs Malaga - MATCHDAY 17 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21168" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972379781020x576.jpg" group-title="Horse Riding", Qualifier Leg - London (GBR) - Race - Longines FEI Jumping WC NAL 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20766" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974141121020x576.jpg" group-title="Football", Celta vs Atletico Madrid - MATCHDAY 17 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (I Screen - AQ)
 https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stablesportstv/asraful
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (PRIME VIDEO - AQ)
