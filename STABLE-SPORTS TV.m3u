@@ -4,7 +4,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20767" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974144741020x576.jpg" group-title="Football", Getafe vs Levante - MATCHDAY 17 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20765" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17974142641020x576.jpg" group-title="Football", Alaves vs Elche - MATCHDAY 17 - LaLiga 2026/27
