@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY HD
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD
-https://livetv.shamon-cable.net:8443/T-Sports-FHD /tracks-v1a1/mono.m3u8
+https://livetv.shamon-cable.net:8443/T-Sports-FHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY HD
