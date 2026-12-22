@@ -1,7 +1,12 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-id="tapmad-21197" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979210281020x576.jpg" group-title="Football", AFC U17 Women’s Asian Cup China 2027 - Draw - Draw - AFC U17 Women’s Asian Cup China 2027
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="B0HSW5QJZ8" tvg-name="Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.312b110d-ad90-472e-89ab-ab0f5b4ac872/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+#EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975646251020x576.jpg" group-title="Cricket", Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD
 http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY(ALL NET Work)
