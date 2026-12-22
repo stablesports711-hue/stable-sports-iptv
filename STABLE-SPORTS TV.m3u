@@ -4,15 +4,15 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+#EXTINF:-1 tvg-id="B0HTBBWWL1" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.603297bc-d8ae-4730-a543-c12089589c27/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",South Africa Women vs. India Women
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd
 #EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17975646251020x576.jpg" group-title="Cricket", Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20402" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979287341020x576.jpg" group-title="Football", Brothers Union Ltd vs Fortis FC Ltd. - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20401" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979286241020x576.jpg" group-title="Football", Fakirerpool Young Mens Club Chattogram City FC - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20400" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979285191020x576.jpg" group-title="Football", Abahani Ltd. Dhaka vs Rahamatgonj MFS - MATCHDAY 9 - Federation Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD
 http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY (Malti Quality)
