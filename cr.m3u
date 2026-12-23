@@ -1,5 +1,10 @@
 #EXTM3U
 
+#EXTM3U
+#EXTINF:-1 tvg-id="iscreen-sports" group-title="iScreen / Sports",iScreen Live
+#EXTVLCOPT:http-referrer=https://iscreen.com.bd/
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/1025528.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/discovery-channel-bengali.png" group-title="SM_IPTV" tvg-language="Bengali",Discovery Channel
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
