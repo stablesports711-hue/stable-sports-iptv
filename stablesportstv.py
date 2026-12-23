@@ -35,8 +35,8 @@ SOURCES_AFTER_CUSTOM = [
 # =========================================================
 
 custom_channels = r"""
-
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD(I-Screen)
+https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stavlesports/asraful
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD
 http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY (Malti Quality)
@@ -50,13 +50,6 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY HD
 http://103.16.24.4:8083/19.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (I Screen - AQ)
-https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stablesportstv/asraful
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10" group-title="LIVE SPORTS", Women's U19 Asia Cup (STARZPLAY - AQ)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
 
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="LIVE SPORTS",Big Bash League (SandBrix)
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
