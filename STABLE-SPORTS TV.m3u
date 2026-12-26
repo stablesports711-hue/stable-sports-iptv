@@ -2,6 +2,14 @@
 
 #EXTINF:-1 tvg-id="tapmad-20826" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979314621020x576.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg" group-title="Cricket", South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20407" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980103241020x576.jpg" group-title="Football", Rahamatgonj MFS vs Fortis FC Ltd. - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20406" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980102611020x576.jpg" group-title="Football", Fakirerpool Young Mens Club vs Brothers Union Ltd - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20405" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17980101961020x576.jpg" group-title="Football", City Club vs Abahani Ltd. Dhaka - Round 10 - Bangladesh Football League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD(I-Screen)
 https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/stavlesports/asraful
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY (Malti Quality)
