@@ -1,5 +1,9 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960351401020x576.jpg" group-title="Cricket", South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20828" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17979345661020x576.jpg" group-title="Cricket", Sydney Thunder vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20958" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17977971291020x576.jpg" group-title="Cricket", MSL - Finals - Final - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEvzYIZNXWhAB14YRrQFWn_ETNL1BWTlYhF14lNdudiMULgNCKr_-tSLs&s=10" group-title="LIVE SPORTS",D3 TROPHY FHD(I-Screen)
