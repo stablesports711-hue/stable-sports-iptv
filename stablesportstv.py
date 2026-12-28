@@ -53,7 +53,7 @@ http://103.205.132.29:8081/T-Sports-FHD/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="LIVE SPORTS",Big Bash League (SandBrix)
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+https://streammedia.sandbrix.live/sandbrix/8c69a8e2c905f7cbcbcc/index.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="LIVE SPORTS",Big Bash League (TEN-Sports)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373119.m3u8
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="LIVE SPORTS",Big Bash League (Fox-501)
