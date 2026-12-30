@@ -55,14 +55,14 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 #EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="LIVE SPORTS",Big Bash League (PTV Sports)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-PTVSports.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League(T-Sports)
 https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League(Sony-Ten 1)
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/336/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League(Geo Super)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-GeoSuper.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League(Cricbuzz)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
 https://stream1.liveland.af/hls/tv/tolo-sport/playlist.m3u8|Referer=https://liveland.af/stablesportstv/asraful 
