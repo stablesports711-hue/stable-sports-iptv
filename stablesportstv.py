@@ -74,7 +74,7 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
-
+https://stream1.liveland.af/hls/tv/tolo-sport/playlist.m3u8 | Referer: https://liveland.af/
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNaeSL_WYl2vC2nvKSBQ0I46iZp8uV7BAPsqSdkwyttPu3dXZxtjmOYWc&s=10" group-title="LIVE SPORTS",Afghanistan Premier League
 
 #EXTINF:-1 group-title="Sports Video" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRug1sv4kDm3YHt7RDjQUfhJPUoFsFvFl23Vfv0vTgm82Q9H0iZOmjqZSs&s=10.png",FIFA Final Match
