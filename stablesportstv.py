@@ -6,7 +6,9 @@ import requests
 # =========================================================
 
 OUTPUT_FILES = [
-    "STABLE-SPORTS TV.m3u"
+    "STABLE-SPORTS TV.m3u",
+    " WEB.m3u"
+
 ]
 
 
